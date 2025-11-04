@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Turismo</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Latest compiled and minified CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Cabeçalho navbar -->
+    <header>
+        <nav class="navbar navbar-expand-sm nav-top">
+            <div class="container-fluid">
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mynavbar">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="mynavbar">
+                    <ul class="navbar-nav me-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="javascript:void(0)">Home
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="javascript:void(0)">Pacotes</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="javascript:void(0)">Contatos</a>
+                        </li>
+                    </ul>
+                    <form class="d-flex">
+                        <input class="form-control me-2" type="text" placeholder="Pesquisar">
+                        <button class="btn btn-primary" type="button">Buscar</button>
+                    </form>
+                </div>
+            </div>
+        </nav>
+
+    </header>
+    <!-- Corpo da página -->
+    <main>
+        <!-- Carrossel -->
+        <div id="demo" class="carousel slide" data-bs-ride="carousel">
+
+            <!-- Indicators/dots -->
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#demo" data-bs-slide-to="0" class="active"></button>
+                <button type="button" data-bs-target="#demo" data-bs-slide-to="1"></button>
+                <button type="button" data-bs-target="#demo" data-bs-slide-to="2"></button>
+
+                <!-- Texto dentro do carrossel -->
+                <div class="carousel-caption">
+                    <h3>Palmas Tocantins</h3>
+                    <p>Conheça a Capital do Estado</p>
+                </div>
+            </div>
+
+            <!-- The slideshow/carousel -->
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="img/jalapao4.png" alt="Los Angeles" class="d-block w-100">
+                </div>
+                <div class="carousel-item active">
+                    <img src="img/jalapao2.jpg" alt="Chicago" class="d-block w-100">
+                </div>
+                <div class="carousel-item">
+                    <div class="d-flex justify-content-center align-items-center" style="max-height: 70vh;">
+                        <div class="ratio ratio-16x9 w-100">
+                            <iframe src="https://www.youtube.com/embed/stViEUSjbvU?autoplay=1&mute=1&controls=0"
+                                title="YouTube video player" frameborder="0"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                allowfullscreen>
+                            </iframe>
+                        </div>
+                    </div>
+                    <div class="carousel-caption d-none d-md-block">
+                        <h5>Vídeo sobre Palmas</h5>
+                        <p><a href="https://www.youtube.com/watch?v=stViEUSjbvU" target="_blank"
+                                class="btn btn-light">Assistir no YouTube</a></p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Left and right controls/icons -->
+            <button class="carousel-control-prev" type="button" data-bs-target="#demo" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#demo" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </button>
+
+        </div>
+        <section class="container-fluid mb-5 cont-1">
+            <div class="p-5">Conheça o Tocantins</div>
+        </section>
+
+        <!-- Pacotes -->
+        <section class="container-fluid row sec--pacotes mb-5">
+            <div class="card col-3 shadow-lg" style="width:400px">
+                <img class="card-img-top" src="img/jalapao1.jpg" alt="Card image">
+                <div class="card-body">
+                    <h4 class="card-title">Jalapão</h4>
+                    <p class="card-text">Viaje com tranquilidade e aproveite cada momento sem se preocupar com os
+                        detalhes.</p>
+                    <a href="#" class="btn btn-primary">COMPRAR</a>
+                </div>
+            </div>
+            <div class="card col-3 shadow-lg" style="width:400px">
+                <img class="card-img-top" src="img/jalapao2.jpg" alt="Card image">
+                <div class="card-body">
+                    <h4 class="card-title">Jalapão</h4>
+                    <p class="card-text">Viaje com tranquilidade e aproveite cada momento sem se preocupar com os
+                        detalhes.</p>
+                    <a href="#" class="btn btn-primary">COMPRAR</a>
+                </div>
+            </div>
+            <div class="card col-3 shadow-lg" style="width:400px">
+                <img class="card-img-top" src="img/jalapao3.png" alt="Card image">
+                <div class="card-body">
+                    <h4 class="card-title">Jalapão</h4>
+                    <p class="card-text">Viaje com tranquilidade e aproveite cada momento sem se preocupar com os
+                        detalhes.</p>
+                    <a href="#" class="btn btn-primary">COMPRAR</a>
+                </div>
+            </div>
+            <div class="card col-3 shadow-lg" style="width:400px">
+                <img class="card-img-top" src="img/jalapao4.png" alt="Card image">
+                <div class="card-body">
+                    <h4 class="card-title">Jalapão</h4>
+                    <p class="card-text">Viaje com tranquilidade e aproveite cada momento sem se preocupar com os
+                        detalhes.</p>
+                    <a href="#" class="btn btn-primary">COMPRAR</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contatos -->
+        <section class="container-fluid p-5 cont-1">
+            <h2>Fale conosco</h2>
+        </section>
+
+        <section class="container-fluid row sec--contato mt-5">
+            <div class="card col-5 shadow-lg">
+                <form action="">
+                    <div class="mb-3 mt-3">
+                        <label for="nome" class="form-label">Nome:</label>
+                        <input type="email" class="form-control" id="nome" placeholder="Informe seu nome" name="nome">
+                    </div>
+                    <div class="mb-3">
+                        <label for="email" class="form-label">E-mail:</label>
+                        <input type="email" class="form-control" id="email" placeholder="informe seu e-mail"
+                            name="email">
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="mensagem">Mensagem:</label>
+                        <textarea class="form-control" rows="5" id="Mensagem" name="text"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Enviar</button>
+                </form>
+            </div>
+            <div class="card col-5 shadow-lg">
+                <div class="contato--lik">
+                    <div>
+                        <p>WhatsApp</p>
+                        <a=""><img src="IMG/icone-whats.png" alt=""></a=>
+                    </div>
+                    <div>
+                        <p>Instagram</p>
+                        <a href=""><img src="IMG/icone-insta.png" alt=""></a>
+                    </div>
+                </div>
+                <div class="contato--endereco">
+                    <p>Nosso Endereço</p>
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d981.7586616699294!2d-48.33441112914695!3d-10.177839223113768!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9324cb77bc932fa5%3A0x9563c5276da1b5b1!2sFecom%C3%A9rcio%20Tocantins!5e0!3m2!1spt-BR!2sbr!4v1762090731620!5m2!1spt-BR!2sbr"
+                        width="500" height="350" style="border:0;" allowfullscreen="" loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="container-fluid fixed-bottom footer--h5">
+        <h5>&copy; Turismo Tocatins</h5>
+    </footer>
+
+</body>
+<!-- Latest compiled JavaScript -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</html>
